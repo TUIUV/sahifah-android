@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="ltr"
+    android:background="@drawable/widget_bg"
+    android:padding="12dp">
+
+    <!-- Left: Interactive Istighfar Tap Button -->
+    <TextView
+        android:id="@+id/widget_tap_btn"
+        android:layout_width="86dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        android:background="@drawable/widget_btn_bg"
+        android:gravity="center"
+        android:text="استغفر"
+        android:textColor="#0A0A0A"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Right: Count + Scaled Dhikr Text Below -->
+    <LinearLayout
+        android:id="@+id/widget_info_box"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toRightOf="@id/widget_tap_btn"
+        android:layout_alignParentRight="true"
+        android:layout_marginLeft="12dp"
+        android:gravity="center_vertical|right"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/widget_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="٠"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+        <TextView
+            android:id="@+id/widget_dhikr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="right"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="أستغفر الله"
+            android:textColor="#AEAEB2"
+            android:textSize="11sp"
+            android:lineSpacingExtra="1dp" />
+    </LinearLayout>
+
+</RelativeLayout>
